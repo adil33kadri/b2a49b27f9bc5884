@@ -1,0 +1,392 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.15,0:00:03.82,Default,,0,0,0,,[thunder rumbles]
+Dialogue: 0,0:00:10.55,0:00:12.25,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:00:12.81,0:00:14.04,Default,,0,0,0,,[slurps]
+Dialogue: 0,0:00:14.05,0:00:17.18,Default,,0,0,0,,[mellow music on radio]
+Dialogue: 0,0:00:17.68,0:00:20.15,Default,,0,0,0,,[whizzes]
+Dialogue: 0,0:00:20.15,0:00:24.42,Default,,0,0,0,,Hmm? And not one drop spilled.\NHa!
+Dialogue: 0,0:00:24.41,0:00:26.18,Default,,0,0,0,,Man, you'd think\Nthese squid heads
+Dialogue: 0,0:00:26.18,0:00:28.65,Default,,0,0,0,,would get sick of the pounding\NI'm always giving them.
+Dialogue: 0,0:00:30.65,0:00:33.78,Default,,0,0,0,,They'll never stop\Nas long as we have Megas.
+Dialogue: 0,0:00:33.78,0:00:35.45,Default,,0,0,0,,Oh, yeah, well, let's see
+Dialogue: 0,0:00:35.45,0:00:39.15,Default,,0,0,0,,what they think\Nof my new modification.
+Dialogue: 0,0:00:39.15,0:00:41.02,Default,,0,0,0,,What new modification?
+Dialogue: 0,0:00:41.01,0:00:43.01,Default,,0,0,0,,Uh, Coop, you know\Nyour modifications
+Dialogue: 0,0:00:43.01,0:00:45.11,Default,,0,0,0,,have a way of backfiring, right?
+Dialogue: 0,0:00:45.11,0:00:48.94,Default,,0,0,0,,Relax.\NI've worked out all the bugs.
+Dialogue: 0,0:00:48.95,0:00:50.18,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:00:53.95,0:00:55.18,Default,,0,0,0,,Uh..
+Dialogue: 0,0:00:56.85,0:00:59.42,Default,,0,0,0,,[footsteps whirr]
+Dialogue: 0,0:00:59.41,0:01:01.01,Default,,0,0,0,,[all growl]
+Dialogue: 0,0:01:01.01,0:01:03.38,Default,,0,0,0,,Well, there might be\Na few more bugs left.
+Dialogue: 0,0:01:04.48,0:01:08.58,Default,,0,0,0,,Uh, where's Coop?
+Dialogue: 0,0:01:08.58,0:01:11.65,Default,,0,0,0,,[engines rumble]
+Dialogue: 0,0:01:11.65,0:01:15.78,Default,,0,0,0,,[both scream]
+Dialogue: 0,0:01:15.78,0:01:17.01,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:01:17.01,0:01:18.58,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:01:27.98,0:01:30.48,Default,,0,0,0,,{\i1}♪ Living here in Jersey ♪{\i0}
+Dialogue: 0,0:01:30.48,0:01:34.05,Default,,0,0,0,,{\i1}♪ Fighting villains from afar ♪{\i0}
+Dialogue: 0,0:01:34.05,0:01:36.42,Default,,0,0,0,,{\i1}♪ You gotta find first gear ♪{\i0}
+Dialogue: 0,0:01:36.41,0:01:40.28,Default,,0,0,0,,{\i1}♪ In your giant robot car ♪{\i0}
+Dialogue: 0,0:01:40.28,0:01:43.25,Default,,0,0,0,,{\i1}♪ You dig giant robots ♪{\i0}
+Dialogue: 0,0:01:43.25,0:01:46.42,Default,,0,0,0,,{\i1}♪ I dig giant robots ♪{\i0}
+Dialogue: 0,0:01:46.41,0:01:49.41,Default,,0,0,0,,{\i1}♪ We dig giant robots ♪{\i0}
+Dialogue: 0,0:01:49.41,0:01:53.34,Default,,0,0,0,,{\i1}♪ Chicks dig giant robots ♪{\i0}
+Dialogue: 0,0:01:55.45,0:01:56.68,Default,,0,0,0,,{\i1}♪ Nice ♪♪{\i0}
+Dialogue: 0,0:01:59.41,0:02:01.78,Default,,0,0,0,,[all rumble]
+Dialogue: 0,0:02:01.78,0:02:03.78,Default,,0,0,0,,[alarm blares]
+Dialogue: 0,0:02:03.78,0:02:05.85,Default,,0,0,0,,(Kiva)\N'Uh, where's propulsion?'
+Dialogue: 0,0:02:05.85,0:02:08.05,Default,,0,0,0,,Don't you know?\NYou built the thing.
+Dialogue: 0,0:02:08.05,0:02:09.98,Default,,0,0,0,,And then Coop tore it apart.
+Dialogue: 0,0:02:09.98,0:02:11.71,Default,,0,0,0,,[alarm blares]
+Dialogue: 0,0:02:11.71,0:02:13.58,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:02:13.58,0:02:14.68,Default,,0,0,0,,Gaah!
+Dialogue: 0,0:02:16.81,0:02:18.08,Default,,0,0,0,,Yaah!
+Dialogue: 0,0:02:28.31,0:02:30.81,Default,,0,0,0,,(Kiva)\N'He's teleported himself..'
+Dialogue: 0,0:02:30.81,0:02:33.01,Default,,0,0,0,,...onto the Glorft mothership.
+Dialogue: 0,0:02:33.01,0:02:36.64,Default,,0,0,0,,What? We have to go get him.\NHere. Let me drive.
+Dialogue: 0,0:02:36.65,0:02:39.72,Default,,0,0,0,,If anyone should know\Nhow to drive Megas, it's me.
+Dialogue: 0,0:02:39.71,0:02:41.34,Default,,0,0,0,,[engines whirr]
+Dialogue: 0,0:02:41.35,0:02:43.65,Default,,0,0,0,,We don't have time for this.
+Dialogue: 0,0:02:43.65,0:02:46.62,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:02:47.75,0:02:50.18,Default,,0,0,0,,If you're gonna drive, drive!
+Dialogue: 0,0:02:51.88,0:02:55.45,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:02:59.75,0:03:00.72,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:03:00.71,0:03:02.11,Default,,0,0,0,,Look out!
+Dialogue: 0,0:03:03.55,0:03:05.78,Default,,0,0,0,,You're an even worse\Ndriver than Coop.
+Dialogue: 0,0:03:08.21,0:03:11.38,Default,,0,0,0,,[somber music]
+Dialogue: 0,0:03:18.85,0:03:20.58,Default,,0,0,0,,Um, hey.
+Dialogue: 0,0:03:20.58,0:03:25.05,Default,,0,0,0,,I don't suppose you guys\Nhave any jerky..
+Dialogue: 0,0:03:25.05,0:03:27.75,Default,,0,0,0,,or string cheese...or both?
+Dialogue: 0,0:03:33.08,0:03:36.21,Default,,0,0,0,,[whirrs]
+Dialogue: 0,0:03:38.85,0:03:41.92,Default,,0,0,0,,So this is the tiresome ape
+Dialogue: 0,0:03:41.91,0:03:44.48,Default,,0,0,0,,that constantly\Nthwarts my plans.
+Dialogue: 0,0:03:47.88,0:03:49.75,Default,,0,0,0,,Not very impressive.
+Dialogue: 0,0:03:49.75,0:03:52.12,Default,,0,0,0,,Yo, I'm right here.
+Dialogue: 0,0:03:52.58,0:03:53.81,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:03:53.81,0:03:56.81,Default,,0,0,0,,Clearly limited intelligence
+Dialogue: 0,0:03:56.81,0:03:59.61,Default,,0,0,0,,hideous biological design
+Dialogue: 0,0:03:59.61,0:04:01.81,Default,,0,0,0,,'poor motor skills.'
+Dialogue: 0,0:04:01.81,0:04:03.68,Default,,0,0,0,,Poor motor skills?
+Dialogue: 0,0:04:03.68,0:04:04.88,Default,,0,0,0,,Have you been paying attention
+Dialogue: 0,0:04:04.88,0:04:06.91,Default,,0,0,0,,'to the whooping\NI've been giving you?'
+Dialogue: 0,0:04:06.91,0:04:11.44,Default,,0,0,0,,You are the one stain on\Nmy perfect record of conquest.
+Dialogue: 0,0:04:11.45,0:04:14.98,Default,,0,0,0,,Then you must've gone up\Nagainst some pretty lame chumps.
+Dialogue: 0,0:04:14.98,0:04:16.68,Default,,0,0,0,,You know nothing!
+Dialogue: 0,0:04:16.68,0:04:19.18,Default,,0,0,0,,I have led the destruction\Nof enemy armies
+Dialogue: 0,0:04:19.18,0:04:21.45,Default,,0,0,0,,in over 100 wars.
+Dialogue: 0,0:04:21.45,0:04:23.85,Default,,0,0,0,,[all cheer]
+Dialogue: 0,0:04:23.85,0:04:24.98,Default,,0,0,0,,Oh, yeah?
+Dialogue: 0,0:04:24.98,0:04:27.85,Default,,0,0,0,,I have led the destruction of..
+Dialogue: 0,0:04:27.85,0:04:31.12,Default,,0,0,0,,...well, uh, lots of stuff
+Dialogue: 0,0:04:31.11,0:04:33.44,Default,,0,0,0,,mostly your robots.
+Dialogue: 0,0:04:33.45,0:04:37.02,Default,,0,0,0,,I have conquered over 8 systems\Nthe universe over!
+Dialogue: 0,0:04:37.01,0:04:39.11,Default,,0,0,0,,[all cheer]
+Dialogue: 0,0:04:39.11,0:04:41.08,Default,,0,0,0,,Ha ha! That's it?
+Dialogue: 0,0:04:41.08,0:04:44.91,Default,,0,0,0,,I've conquered\Nover 8 video-game systems
+Dialogue: 0,0:04:44.91,0:04:46.48,Default,,0,0,0,,in the last month.
+Dialogue: 0,0:04:48.31,0:04:52.51,Default,,0,0,0,,I have never been defeated!
+Dialogue: 0,0:04:52.51,0:04:53.88,Default,,0,0,0,,Never!
+Dialogue: 0,0:04:53.88,0:04:55.41,Default,,0,0,0,,I don't remember it that way.
+Dialogue: 0,0:04:55.41,0:04:57.11,Default,,0,0,0,,[all grumble]
+Dialogue: 0,0:04:57.11,0:04:59.41,Default,,0,0,0,,Listen carefully, monkey man.
+Dialogue: 0,0:04:59.41,0:05:01.21,Default,,0,0,0,,You will turn over the prototype
+Dialogue: 0,0:05:01.21,0:05:04.28,Default,,0,0,0,,and tell me how to reactivate\Nthe time drive
+Dialogue: 0,0:05:04.28,0:05:08.38,Default,,0,0,0,,and then I will\Nsubjugate your world
+Dialogue: 0,0:05:08.38,0:05:11.68,Default,,0,0,0,,and return to my time a hero.
+Dialogue: 0,0:05:11.68,0:05:15.95,Default,,0,0,0,,Earth past, present, and future
+Dialogue: 0,0:05:15.95,0:05:18.18,Default,,0,0,0,,shall belong to the Glorft!
+Dialogue: 0,0:05:18.18,0:05:20.15,Default,,0,0,0,,I ain't telling you nothing.
+Dialogue: 0,0:05:20.15,0:05:22.15,Default,,0,0,0,,I've whooped you creeps\Nsince you showed up
+Dialogue: 0,0:05:22.15,0:05:24.72,Default,,0,0,0,,and I'm gonna do it again\Nthis time.
+Dialogue: 0,0:05:24.71,0:05:27.41,Default,,0,0,0,,Fool, since you are too stupid
+Dialogue: 0,0:05:27.41,0:05:29.68,Default,,0,0,0,,to admit defeat\Nand give me the information
+Dialogue: 0,0:05:29.68,0:05:34.21,Default,,0,0,0,,you force me to move on\Nto more extreme measures.
+Dialogue: 0,0:05:39.88,0:05:41.98,Default,,0,0,0,,For a hot shot pilot\Nfrom the future
+Dialogue: 0,0:05:41.98,0:05:43.31,Default,,0,0,0,,you ain't so hot.
+Dialogue: 0,0:05:43.31,0:05:45.34,Default,,0,0,0,,Get out and walk\Nif you don't like it.
+Dialogue: 0,0:05:45.35,0:05:47.62,Default,,0,0,0,,Yeah? Maybe I will, then.
+Dialogue: 0,0:05:47.61,0:05:50.61,Default,,0,0,0,,[bombs whizz]
+Dialogue: 0,0:05:52.58,0:05:54.78,Default,,0,0,0,,Or not. Do something.
+Dialogue: 0,0:05:54.78,0:05:58.55,Default,,0,0,0,,I can't do anything until\NI find the navigation computer.
+Dialogue: 0,0:05:58.55,0:06:00.62,Default,,0,0,0,,Coop would probably\Njust stick it in the glove box
+Dialogue: 0,0:06:00.61,0:06:03.58,Default,,0,0,0,,because he'd never use\Nsome navigational computer.
+Dialogue: 0,0:06:04.58,0:06:07.55,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:06:10.28,0:06:13.08,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:06:14.91,0:06:18.04,Default,,0,0,0,,Oh, come on. Come on.
+Dialogue: 0,0:06:18.05,0:06:21.22,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:06:22.81,0:06:24.21,Default,,0,0,0,,Nice.
+Dialogue: 0,0:06:24.21,0:06:26.71,Default,,0,0,0,,I mean, not bad.
+Dialogue: 0,0:06:26.71,0:06:28.14,Default,,0,0,0,,I hope Coop is okay.
+Dialogue: 0,0:06:29.38,0:06:30.38,Default,,0,0,0,,Me, too.
+Dialogue: 0,0:06:30.38,0:06:32.81,Default,,0,0,0,,Aah!
+Dialogue: 0,0:06:32.81,0:06:35.81,Default,,0,0,0,,Ooh! Ay!
+Dialogue: 0,0:06:35.81,0:06:39.48,Default,,0,0,0,,You want this?
+Dialogue: 0,0:06:39.48,0:06:41.75,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:06:41.75,0:06:44.62,Default,,0,0,0,,You slimy, green sucker.
+Dialogue: 0,0:06:44.61,0:06:47.88,Default,,0,0,0,,Tell me how to control\Nthe prototype's time drive!
+Dialogue: 0,0:06:47.88,0:06:51.75,Default,,0,0,0,,No way.
+Dialogue: 0,0:06:51.75,0:06:54.75,Default,,0,0,0,,[screams]
+Dialogue: 0,0:06:56.05,0:06:58.12,Default,,0,0,0,,A philly cheesesteak?
+Dialogue: 0,0:06:58.11,0:07:00.48,Default,,0,0,0,,Oh, man, that's low.
+Dialogue: 0,0:07:02.61,0:07:05.38,Default,,0,0,0,,Mm. Mm. Mm.
+Dialogue: 0,0:07:05.38,0:07:07.31,Default,,0,0,0,,Mmm.
+Dialogue: 0,0:07:07.31,0:07:08.44,Default,,0,0,0,,[gulp]
+Dialogue: 0,0:07:08.45,0:07:10.08,Default,,0,0,0,,Mmm!
+Dialogue: 0,0:07:10.08,0:07:14.11,Default,,0,0,0,,I'll remember this\Nwhen I'm back in my bot.
+Dialogue: 0,0:07:14.11,0:07:16.81,Default,,0,0,0,,Give me the information\Nto pilot the prototype!
+Dialogue: 0,0:07:16.81,0:07:20.28,Default,,0,0,0,,No. No one drives Megas but me.
+Dialogue: 0,0:07:20.28,0:07:22.91,Default,,0,0,0,,(Glorft #1)\N'Warmaster, the prototype\Nis approaching.'
+Dialogue: 0,0:07:22.91,0:07:25.04,Default,,0,0,0,,- Approaching?\N- Approaching?
+Dialogue: 0,0:07:25.05,0:07:26.38,Default,,0,0,0,,If he's here
+Dialogue: 0,0:07:26.38,0:07:29.68,Default,,0,0,0,,then who the drorp\Nis controlling the prototype?
+Dialogue: 0,0:07:29.68,0:07:31.31,Default,,0,0,0,,Keep an eye on the prisoner.
+Dialogue: 0,0:07:33.75,0:07:35.42,Default,,0,0,0,,Now that's just mean.
+Dialogue: 0,0:07:36.11,0:07:37.81,Default,,0,0,0,,Show me the prototype.
+Dialogue: 0,0:07:37.81,0:07:39.11,Default,,0,0,0,,There.
+Dialogue: 0,0:07:39.11,0:07:40.91,Default,,0,0,0,,[alarms blare]
+Dialogue: 0,0:07:40.91,0:07:42.48,Default,,0,0,0,,What is it doing?
+Dialogue: 0,0:07:42.48,0:07:45.88,Default,,0,0,0,,Look out. Left! No!\NRight! Watch it!
+Dialogue: 0,0:07:45.88,0:07:48.55,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:07:48.55,0:07:52.15,Default,,0,0,0,,Just tell me where Coop\Nwould put the weapons controls.
+Dialogue: 0,0:07:52.15,0:07:53.98,Default,,0,0,0,,Hit the circle button,\Nit's always
+Dialogue: 0,0:07:53.98,0:07:55.58,Default,,0,0,0,,the circle button to fire.
+Dialogue: 0,0:07:55.58,0:07:57.68,Default,,0,0,0,,[beep]
+Dialogue: 0,0:07:57.68,0:07:59.28,Default,,0,0,0,,[engine clatters]
+Dialogue: 0,0:08:02.98,0:08:05.95,Default,,0,0,0,,I've always hated you.
+Dialogue: 0,0:08:05.95,0:08:07.12,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:08:07.11,0:08:10.58,Default,,0,0,0,,Sir, the prototype\Nhas crashed into us.
+Dialogue: 0,0:08:10.58,0:08:12.35,Default,,0,0,0,,Send a team to retrieve it
+Dialogue: 0,0:08:12.35,0:08:16.48,Default,,0,0,0,,and bring the Karajor within\Nstriking distance of earth.
+Dialogue: 0,0:08:16.48,0:08:20.48,Default,,0,0,0,,Today we take back the future!
+Dialogue: 0,0:08:22.75,0:08:23.92,Default,,0,0,0,,[comic music]
+Dialogue: 0,0:08:23.91,0:08:27.08,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:08:29.95,0:08:31.68,Default,,0,0,0,,This is bad.
+Dialogue: 0,0:08:31.68,0:08:34.55,Default,,0,0,0,,The Glorft have Megas and Coop.
+Dialogue: 0,0:08:34.55,0:08:36.02,Default,,0,0,0,,And us.
+Dialogue: 0,0:08:36.01,0:08:41.31,Default,,0,0,0,,You should've let me drive.
+Dialogue: 0,0:08:41.31,0:08:43.11,Default,,0,0,0,,Hey, where's my pals?
+Dialogue: 0,0:08:43.11,0:08:47.08,Default,,0,0,0,,We have them,\Nand they're alive...for now.
+Dialogue: 0,0:08:47.08,0:08:48.75,Default,,0,0,0,,If you hurt them..
+Dialogue: 0,0:08:48.75,0:08:50.58,Default,,0,0,0,,Oh, if I were you
+Dialogue: 0,0:08:50.58,0:08:52.98,Default,,0,0,0,,I would be less concerned\Nabout your friends
+Dialogue: 0,0:08:52.98,0:08:56.48,Default,,0,0,0,,and more worried about what\NI will do if you don't cooperate
+Dialogue: 0,0:08:56.48,0:08:59.18,Default,,0,0,0,,and show me how to activate\Nthe time drive.
+Dialogue: 0,0:09:00.35,0:09:02.98,Default,,0,0,0,,Time drive?\NHeck, I broke that a while ago.
+Dialogue: 0,0:09:02.98,0:09:08.18,Default,,0,0,0,,And it's, uh, I mean, sure.\NNo problem. Right this way.
+Dialogue: 0,0:09:09.28,0:09:12.88,Default,,0,0,0,,Release him,\Ntry anything smart..
+Dialogue: 0,0:09:12.88,0:09:15.01,Default,,0,0,0,,and I'll have you vaporized.
+Dialogue: 0,0:09:15.01,0:09:17.68,Default,,0,0,0,,Smart? That ain't my style.
+Dialogue: 0,0:09:17.68,0:09:19.21,Default,,0,0,0,,[whizzes]
+Dialogue: 0,0:09:21.91,0:09:24.44,Default,,0,0,0,,Someone messed with my seat.
+Dialogue: 0,0:09:24.45,0:09:25.98,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:09:25.98,0:09:28.41,Default,,0,0,0,,Took, like, a month\Nto get it just right.
+Dialogue: 0,0:09:28.41,0:09:30.04,Default,,0,0,0,,[growls]
+Dialogue: 0,0:09:30.05,0:09:31.15,Default,,0,0,0,,Alright.
+Dialogue: 0,0:09:31.15,0:09:34.12,Default,,0,0,0,,First, you got to turn it on.
+Dialogue: 0,0:09:34.11,0:09:35.94,Default,,0,0,0,,[engine ignites]
+Dialogue: 0,0:09:35.95,0:09:37.68,Default,,0,0,0,,Then you just press this.
+Dialogue: 0,0:09:40.91,0:09:42.24,Default,,0,0,0,,Wow.
+Dialogue: 0,0:09:42.25,0:09:45.68,Default,,0,0,0,,I didn't think\Nit would actually work.
+Dialogue: 0,0:09:45.68,0:09:48.45,Default,,0,0,0,,And who says\Nmy modifications backfire?
+Dialogue: 0,0:09:48.45,0:09:50.78,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:09:50.78,0:09:52.11,Default,,0,0,0,,Don't let him get away
+Dialogue: 0,0:09:52.11,0:09:56.91,Default,,0,0,0,,or I will have\Nall of your jorblogs!
+Dialogue: 0,0:09:56.91,0:09:59.38,Default,,0,0,0,,Whoow!
+Dialogue: 0,0:09:59.38,0:10:01.58,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:10:01.58,0:10:02.91,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:10:02.91,0:10:04.84,Default,,0,0,0,,(Coop)\NWhoo! Yeah!
+Dialogue: 0,0:10:04.85,0:10:06.38,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:10:06.38,0:10:07.48,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:10:10.61,0:10:13.74,Default,,0,0,0,,[whirrs]
+Dialogue: 0,0:10:13.75,0:10:15.02,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:10:15.01,0:10:18.14,Default,,0,0,0,,[engines rumble]
+Dialogue: 0,0:10:26.35,0:10:28.75,Default,,0,0,0,,Kiva. Hey, kiva, where you at?
+Dialogue: 0,0:10:29.88,0:10:32.51,Default,,0,0,0,,Don't worry, guys.\NI'll save you.
+Dialogue: 0,0:10:32.51,0:10:34.54,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:10:34.55,0:10:36.08,Default,,0,0,0,,Ha! Suckers.
+Dialogue: 0,0:10:36.08,0:10:38.85,Default,,0,0,0,,You wouldn't last a second\Non the jersey turnpike.
+Dialogue: 0,0:10:38.85,0:10:41.85,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:10:50.55,0:10:51.62,Default,,0,0,0,,Oh, boy.
+Dialogue: 0,0:10:51.61,0:10:55.81,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:10:55.81,0:10:58.58,Default,,0,0,0,,Come on, baby. Come on.
+Dialogue: 0,0:10:59.11,0:11:01.61,Default,,0,0,0,,Whoa! Yaah!
+Dialogue: 0,0:11:05.98,0:11:07.41,Default,,0,0,0,,Whoo!
+Dialogue: 0,0:11:07.41,0:11:11.61,Default,,0,0,0,,How's that for poor motor skills\Nyou loser?
+Dialogue: 0,0:11:11.61,0:11:12.74,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:12.75,0:11:14.85,Default,,0,0,0,,Send in more Meks!
+Dialogue: 0,0:11:14.85,0:11:16.48,Default,,0,0,0,,Sir, he's proving hard to catch.
+Dialogue: 0,0:11:16.48,0:11:19.55,Default,,0,0,0,,His craft is small and fast\Nwhile our Meks were never--
+Dialogue: 0,0:11:19.55,0:11:20.68,Default,,0,0,0,,I'll do it myself!
+Dialogue: 0,0:11:20.68,0:11:23.61,Default,,0,0,0,,The earth is defenseless.\NWe should attack.
+Dialogue: 0,0:11:23.61,0:11:27.21,Default,,0,0,0,,We can conquer\Nthat puny planet anytime.
+Dialogue: 0,0:11:27.21,0:11:29.81,Default,,0,0,0,,I want that monkey now!
+Dialogue: 0,0:11:31.98,0:11:33.78,Default,,0,0,0,,(Jamie)\N'Thanks a lot, Kiva.'
+Dialogue: 0,0:11:33.78,0:11:35.68,Default,,0,0,0,,Of all the things I could be\Ndoing right now
+Dialogue: 0,0:11:35.68,0:11:38.95,Default,,0,0,0,,sitting in a Glorft prison\Nisn't high on my list
+Dialogue: 0,0:11:38.95,0:11:40.32,Default,,0,0,0,,especially with you.
+Dialogue: 0,0:11:40.31,0:11:42.21,Default,,0,0,0,,Would you stop whining?
+Dialogue: 0,0:11:42.21,0:11:45.41,Default,,0,0,0,,This isn't my idea\Nof an ideal situation, either
+Dialogue: 0,0:11:45.41,0:11:47.44,Default,,0,0,0,,but at least\NI'm not crying about it.
+Dialogue: 0,0:11:47.45,0:11:50.45,Default,,0,0,0,,Man, a few months ago,\Nno one was trying to kill me.
+Dialogue: 0,0:11:50.45,0:11:52.82,Default,,0,0,0,,I mean, it was just me\Nand my pal hanging
+Dialogue: 0,0:11:52.81,0:11:54.24,Default,,0,0,0,,and then you show up.
+Dialogue: 0,0:11:54.25,0:11:57.18,Default,,0,0,0,,(Kiva)\N'So\N{\i1}hang{\i0}\Nwith your other pals.'
+Dialogue: 0,0:11:57.18,0:11:59.55,Default,,0,0,0,,I don't have\Nany other friends, okay?
+Dialogue: 0,0:11:59.55,0:12:01.75,Default,,0,0,0,,You take Coop on this\N``save the world`` gig
+Dialogue: 0,0:12:01.75,0:12:03.15,Default,,0,0,0,,and I'm left with nothing.
+Dialogue: 0,0:12:05.11,0:12:06.98,Default,,0,0,0,,[loud thuds]
+Dialogue: 0,0:12:06.98,0:12:09.15,Default,,0,0,0,,[door whirrs]
+Dialogue: 0,0:12:09.15,0:12:13.88,Default,,0,0,0,,You coming?
+Dialogue: 0,0:12:13.88,0:12:16.51,Default,,0,0,0,,- How..\N- These guys weren't so tough.
+Dialogue: 0,0:12:16.51,0:12:19.31,Default,,0,0,0,,- But you..\N- Come on. Let's go find Coop.
+Dialogue: 0,0:12:19.31,0:12:21.11,Default,,0,0,0,,Yeah, but we'll never be\Nable to find him
+Dialogue: 0,0:12:21.11,0:12:23.48,Default,,0,0,0,,in this crazy ship.
+Dialogue: 0,0:12:23.48,0:12:25.45,Default,,0,0,0,,Aah!
+Dialogue: 0,0:12:25.45,0:12:27.12,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:12:27.11,0:12:29.04,Default,,0,0,0,,I've been looking\Nall over for you guys.
+Dialogue: 0,0:12:29.05,0:12:30.98,Default,,0,0,0,,- Coop?\N- You almost killed me.
+Dialogue: 0,0:12:30.98,0:12:33.91,Default,,0,0,0,,[engines rumble]
+Dialogue: 0,0:12:33.91,0:12:35.14,Default,,0,0,0,,Get in.
+Dialogue: 0,0:12:35.15,0:12:36.45,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:12:38.38,0:12:43.01,Default,,0,0,0,,Hang on.
+Dialogue: 0,0:12:43.01,0:12:44.88,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:12:46.88,0:12:49.91,Default,,0,0,0,,How did you get the car?\NWhere's Megas?
+Dialogue: 0,0:12:49.91,0:12:52.01,Default,,0,0,0,,The green dude still got it.
+Dialogue: 0,0:12:52.01,0:12:53.41,Default,,0,0,0,,How'd you fly it here?
+Dialogue: 0,0:12:53.41,0:12:55.71,Default,,0,0,0,,Actually, Jamie was a big help.
+Dialogue: 0,0:12:56.88,0:12:58.08,Default,,0,0,0,,This Jamie?
+Dialogue: 0,0:12:58.08,0:13:01.08,Default,,0,0,0,,Yeah. I got us out.
+Dialogue: 0,0:13:01.08,0:13:03.15,Default,,0,0,0,,Well, Kiva did most of the work.
+Dialogue: 0,0:13:03.15,0:13:06.32,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:13:07.31,0:13:09.81,Default,,0,0,0,,Man, what did the Glorft\Ndo to you?
+Dialogue: 0,0:13:12.88,0:13:15.88,Default,,0,0,0,,[engines rev]
+Dialogue: 0,0:13:27.31,0:13:30.61,Default,,0,0,0,,The use of unnecessary force\Nin capturing the earthers
+Dialogue: 0,0:13:30.61,0:13:32.84,Default,,0,0,0,,has been approved.
+Dialogue: 0,0:13:32.85,0:13:34.88,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:13:34.88,0:13:37.88,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:13:46.35,0:13:49.35,Default,,0,0,0,,[revs]
+Dialogue: 0,0:13:57.61,0:13:58.98,Default,,0,0,0,,(Kiva)\N'Coop!'
+Dialogue: 0,0:13:58.98,0:14:00.65,Default,,0,0,0,,[revs]
+Dialogue: 0,0:14:00.65,0:14:03.62,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:14:03.61,0:14:06.61,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:14:09.75,0:14:12.72,Default,,0,0,0,,[engines rumble]
+Dialogue: 0,0:14:15.25,0:14:17.85,Default,,0,0,0,,(Jamie)\N'This place has got everything.'
+Dialogue: 0,0:14:17.85,0:14:20.42,Default,,0,0,0,,[gurgles]
+Dialogue: 0,0:14:21.28,0:14:22.98,Default,,0,0,0,,Wonder if they got\Na drive-through.
+Dialogue: 0,0:14:22.98,0:14:24.85,Default,,0,0,0,,I could really\Ngo for a philly cheesesteak
+Dialogue: 0,0:14:24.85,0:14:26.08,Default,,0,0,0,,right about now.
+Dialogue: 0,0:14:27.38,0:14:30.38,Default,,0,0,0,,[revs]
+Dialogue: 0,0:14:34.81,0:14:39.28,Default,,0,0,0,,Now you know why I put\N10 cylinders in this bad boy.
+Dialogue: 0,0:14:39.28,0:14:40.55,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:14:40.55,0:14:43.05,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:14:43.05,0:14:45.92,Default,,0,0,0,,(Gorrath)\NThis is where it all ends.
+Dialogue: 0,0:14:45.91,0:14:49.08,Default,,0,0,0,,[wind gushes]
+Dialogue: 0,0:14:49.08,0:14:51.61,Default,,0,0,0,,Maybe you should've\Nput in 12 cylinders.
+Dialogue: 0,0:14:53.08,0:14:56.01,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:14:56.01,0:14:57.41,Default,,0,0,0,,Well, earther
+Dialogue: 0,0:14:57.41,0:15:00.04,Default,,0,0,0,,this is where\Nwe say our good-byes.
+Dialogue: 0,0:15:00.05,0:15:02.35,Default,,0,0,0,,All units, destroy them!
+Dialogue: 0,0:15:02.35,0:15:03.98,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:15:03.98,0:15:06.45,Default,,0,0,0,,Oh, what now?
+Dialogue: 0,0:15:06.45,0:15:07.92,Default,,0,0,0,,(Gorrath)\N'What's going on?'
+Dialogue: 0,0:15:07.91,0:15:10.11,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:15:10.11,0:15:13.28,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:15:22.45,0:15:24.32,Default,,0,0,0,,You couldn't have\Ndone that earlier?
+Dialogue: 0,0:15:24.31,0:15:26.88,Default,,0,0,0,,Now, where's the fun in that?
+Dialogue: 0,0:15:26.88,0:15:28.11,Default,,0,0,0,,Nice.
+Dialogue: 0,0:15:30.91,0:15:34.61,Default,,0,0,0,,Fun, Coop, we're in the depths\Nof a glorft mothership
+Dialogue: 0,0:15:34.61,0:15:37.08,Default,,0,0,0,,'facing thousands\Nof enemy Meks.'
+Dialogue: 0,0:15:37.08,0:15:39.15,Default,,0,0,0,,Like I said, fun.
+Dialogue: 0,0:15:39.15,0:15:40.95,Default,,0,0,0,,Now for a little payback
+Dialogue: 0,0:15:40.95,0:15:43.12,Default,,0,0,0,,me and Megas\Nversus a bunch of Glorft bots
+Dialogue: 0,0:15:43.11,0:15:45.21,Default,,0,0,0,,that got\Nthe home-field advantage.
+Dialogue: 0,0:15:45.21,0:15:46.84,Default,,0,0,0,,Sounds fair to me.
+Dialogue: 0,0:15:46.85,0:15:49.98,Default,,0,0,0,,Hey, squid,\Nabout those good-byes
+Dialogue: 0,0:15:49.98,0:15:52.01,Default,,0,0,0,,uh, bye-bye.
+Dialogue: 0,0:15:52.01,0:15:53.34,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:15:53.35,0:15:54.85,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:15:54.85,0:15:56.88,Default,,0,0,0,,Yaah!
+Dialogue: 0,0:16:04.48,0:16:07.25,Default,,0,0,0,,Waah!
+Dialogue: 0,0:16:10.41,0:16:14.14,Default,,0,0,0,,All remaining squadrons,\Nattack the prototype!
+Dialogue: 0,0:16:21.98,0:16:25.15,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:16:38.71,0:16:40.28,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:16:47.61,0:16:50.48,Default,,0,0,0,,[whizzes]
+Dialogue: 0,0:16:52.41,0:16:53.88,Default,,0,0,0,,Just give up.
+Dialogue: 0,0:16:53.88,0:16:56.88,Default,,0,0,0,,There's no need\Nto keep fighting.
+Dialogue: 0,0:16:56.88,0:16:58.15,Default,,0,0,0,,Take him.
+Dialogue: 0,0:16:58.15,0:17:01.32,Default,,0,0,0,,[Meks whizz]
+Dialogue: 0,0:17:07.85,0:17:10.85,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:17:12.18,0:17:15.35,Default,,0,0,0,,[somber music]
+Dialogue: 0,0:17:19.51,0:17:20.61,Default,,0,0,0,,Aah!
+Dialogue: 0,0:17:24.68,0:17:27.68,Default,,0,0,0,,[all scream]
+Dialogue: 0,0:17:32.85,0:17:35.72,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:17:35.71,0:17:38.14,Default,,0,0,0,,Prepare for the invasion.
+Dialogue: 0,0:17:38.15,0:17:40.85,Default,,0,0,0,,This world is now ours.
+Dialogue: 0,0:17:40.85,0:17:43.82,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:17:52.28,0:17:54.65,Default,,0,0,0,,I got to tell you,\NI'm getting pretty sick
+Dialogue: 0,0:17:54.65,0:17:58.12,Default,,0,0,0,,of this ``you attack\Nand I kick your butt`` routine.
+Dialogue: 0,0:17:58.11,0:18:01.28,Default,,0,0,0,,- You!\N- Come on. Don't stop now.
+Dialogue: 0,0:18:01.28,0:18:03.58,Default,,0,0,0,,What else you got,\NI only got one arm
+Dialogue: 0,0:18:03.58,0:18:06.21,Default,,0,0,0,,and I'm still\Nwiping the floor with you.
+Dialogue: 0,0:18:06.21,0:18:08.04,Default,,0,0,0,,I think you're gonna\Nneed a bigger robot
+Dialogue: 0,0:18:08.05,0:18:09.78,Default,,0,0,0,,if you want to play\Nwith me anymore.
+Dialogue: 0,0:18:11.21,0:18:15.11,Default,,0,0,0,,What, you want me to drop\Nthe other arm so it's fair?
+Dialogue: 0,0:18:15.11,0:18:19.54,Default,,0,0,0,,Let's see how you like\Nthe Eradicator.
+Dialogue: 0,0:18:21.28,0:18:24.88,Default,,0,0,0,,[whizzes and rumbles]
+Dialogue: 0,0:18:24.88,0:18:27.85,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:18:47.31,0:18:50.68,Default,,0,0,0,,Well...that's pretty big.
+Dialogue: 0,0:18:50.68,0:18:54.45,Default,,0,0,0,,You had to ask if he had\Na bigger robot, didn't you?
+Dialogue: 0,0:18:54.45,0:18:58.12,Default,,0,0,0,,I was going to enslave\Nyour pathetic race
+Dialogue: 0,0:18:58.11,0:19:02.14,Default,,0,0,0,,but now I'll just\Nturn you all to paste.
+Dialogue: 0,0:19:02.15,0:19:03.85,Default,,0,0,0,,Sir, may I remind you\Nthat we need
+Dialogue: 0,0:19:03.85,0:19:06.52,Default,,0,0,0,,the prototype's time drive\Nin order to get back?
+Dialogue: 0,0:19:06.51,0:19:09.11,Default,,0,0,0,,Then we won't go back!
+Dialogue: 0,0:19:09.11,0:19:11.68,Default,,0,0,0,,Now activate the weapon.
+Dialogue: 0,0:19:11.68,0:19:13.58,Default,,0,0,0,,[whizzes]
+Dialogue: 0,0:19:13.58,0:19:16.28,Default,,0,0,0,,No. This can't be.
+Dialogue: 0,0:19:16.28,0:19:20.38,Default,,0,0,0,,I'm ready for you\Nto save the world now, Coop.
+Dialogue: 0,0:19:20.38,0:19:22.08,Default,,0,0,0,,Um, yeah.
+Dialogue: 0,0:19:22.08,0:19:24.78,Default,,0,0,0,,'Where's that ``save the world``\Nbutton again?'
+Dialogue: 0,0:19:24.78,0:19:27.75,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:19:35.95,0:19:39.62,Default,,0,0,0,,My big glug! Nooo!
+Dialogue: 0,0:19:42.85,0:19:44.12,Default,,0,0,0,,What the..
+Dialogue: 0,0:20:00.51,0:20:01.84,Default,,0,0,0,,[alarm blares]
+Dialogue: 0,0:20:01.85,0:20:03.82,Default,,0,0,0,,Sir, the no-space generators.
+Dialogue: 0,0:20:03.81,0:20:05.51,Default,,0,0,0,,We're losing containment.
+Dialogue: 0,0:20:05.51,0:20:06.74,Default,,0,0,0,,Deactivate them!
+Dialogue: 0,0:20:08.55,0:20:09.65,Default,,0,0,0,,We can't.
+Dialogue: 0,0:20:12.71,0:20:13.81,Default,,0,0,0,,Look out!
+Dialogue: 0,0:20:15.91,0:20:18.24,Default,,0,0,0,,Whoa. Ha ha ha!
+Dialogue: 0,0:20:18.25,0:20:19.88,Default,,0,0,0,,Talk about an arm for an arm.
+Dialogue: 0,0:20:21.25,0:20:22.75,Default,,0,0,0,,Aah!
+Dialogue: 0,0:20:22.75,0:20:26.82,Default,,0,0,0,,How, how did that primitive know\Nwhere to hit us?
+Dialogue: 0,0:20:26.81,0:20:29.54,Default,,0,0,0,,The ship is coming apart.\NYou've killed us all.
+Dialogue: 0,0:20:31.81,0:20:34.41,Default,,0,0,0,,[revs]
+Dialogue: 0,0:20:35.71,0:20:40.14,Default,,0,0,0,,You think you've won, I'll\Nfinish this if I have to tear
+Dialogue: 0,0:20:40.15,0:20:42.68,Default,,0,0,0,,the very universe apart\Nwith my bare--
+Dialogue: 0,0:20:45.51,0:20:48.28,Default,,0,0,0,,Man, now I really need\Na new big glug
+Dialogue: 0,0:20:48.28,0:20:51.01,Default,,0,0,0,,and a cheesesteak or 28.
+Dialogue: 0,0:20:51.01,0:20:54.08,Default,,0,0,0,,Coop, you just destroyed\Nthe Glorft.
+Dialogue: 0,0:20:54.08,0:20:57.11,Default,,0,0,0,,So? What'd you think\Nwas gonna happen?
+Dialogue: 0,0:20:57.11,0:20:58.71,Default,,0,0,0,,[rumbles]
+Dialogue: 0,0:21:06.01,0:21:09.84,Default,,0,0,0,,{\i1}♪ Thanks for everything ♪{\i0}
+Dialogue: 0,0:21:09.85,0:21:14.12,Default,,0,0,0,,{\i1}♪ All those special things ♪{\i0}
+Dialogue: 0,0:21:14.11,0:21:16.94,Default,,0,0,0,,{\i1}♪ The stolen moments shared ♪{\i0}
+Dialogue: 0,0:21:16.95,0:21:19.15,Default,,0,0,0,,{\i1}♪ When we were unprepared ♪{\i0}
+Dialogue: 0,0:21:19.15,0:21:24.22,Default,,0,0,0,,{\i1}♪ For anything ♪{\i0}
+Dialogue: 0,0:21:24.21,0:21:26.24,Default,,0,0,0,,{\i1}♪ Walking in the park ♪{\i0}
+Dialogue: 0,0:21:26.25,0:21:29.18,Default,,0,0,0,,{\i1}♪ That sudden summer storm ♪{\i0}
+Dialogue: 0,0:21:31.41,0:21:34.41,Default,,0,0,0,,[gunshots]
